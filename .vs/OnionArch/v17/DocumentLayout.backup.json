@@ -1,0 +1,358 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\All .net\\OnionArch\\OnionArch\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A4C4919A-FF17-4889-A204-0C6379BDD3E2}|ECom.Application\\ECom.Application.csproj|d:\\all .net\\onionarch\\onionarch\\ecom.application\\service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4C4919A-FF17-4889-A204-0C6379BDD3E2}|ECom.Application\\ECom.Application.csproj|solutionrelative:ecom.application\\service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99DCBCFA-925A-4765-A4DA-4BC8B21EE6B6}|Presentation\\Presentation.csproj|d:\\all .net\\onionarch\\onionarch\\presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{99DCBCFA-925A-4765-A4DA-4BC8B21EE6B6}|Presentation\\Presentation.csproj|solutionrelative:presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99DCBCFA-925A-4765-A4DA-4BC8B21EE6B6}|Presentation\\Presentation.csproj|d:\\all .net\\onionarch\\onionarch\\presentation\\presentation.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{99DCBCFA-925A-4765-A4DA-4BC8B21EE6B6}|Presentation\\Presentation.csproj|solutionrelative:presentation\\presentation.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99DCBCFA-925A-4765-A4DA-4BC8B21EE6B6}|Presentation\\Presentation.csproj|d:\\all .net\\onionarch\\onionarch\\presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99DCBCFA-925A-4765-A4DA-4BC8B21EE6B6}|Presentation\\Presentation.csproj|solutionrelative:presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99DCBCFA-925A-4765-A4DA-4BC8B21EE6B6}|Presentation\\Presentation.csproj|d:\\all .net\\onionarch\\onionarch\\presentation\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99DCBCFA-925A-4765-A4DA-4BC8B21EE6B6}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99DCBCFA-925A-4765-A4DA-4BC8B21EE6B6}|Presentation\\Presentation.csproj|d:\\all .net\\onionarch\\onionarch\\presentation\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{99DCBCFA-925A-4765-A4DA-4BC8B21EE6B6}|Presentation\\Presentation.csproj|solutionrelative:presentation\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3591375B-DBAF-44DE-B327-FED598570734}|ECom.Infrastructure\\ECom.Infrastructure.csproj|d:\\all .net\\onionarch\\onionarch\\ecom.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3591375B-DBAF-44DE-B327-FED598570734}|ECom.Infrastructure\\ECom.Infrastructure.csproj|solutionrelative:ecom.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3591375B-DBAF-44DE-B327-FED598570734}|ECom.Infrastructure\\ECom.Infrastructure.csproj|d:\\all .net\\onionarch\\onionarch\\ecom.infrastructure\\ecom.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3591375B-DBAF-44DE-B327-FED598570734}|ECom.Infrastructure\\ECom.Infrastructure.csproj|solutionrelative:ecom.infrastructure\\ecom.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99DCBCFA-925A-4765-A4DA-4BC8B21EE6B6}|Presentation\\Presentation.csproj|d:\\all .net\\onionarch\\onionarch\\presentation\\viewmodels\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99DCBCFA-925A-4765-A4DA-4BC8B21EE6B6}|Presentation\\Presentation.csproj|solutionrelative:presentation\\viewmodels\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20684FDD-0D68-46C3-A897-46D4971C89BA}|ECom.Domain\\ECom.Domain.csproj|d:\\all .net\\onionarch\\onionarch\\ecom.domain\\irepositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20684FDD-0D68-46C3-A897-46D4971C89BA}|ECom.Domain\\ECom.Domain.csproj|solutionrelative:ecom.domain\\irepositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20684FDD-0D68-46C3-A897-46D4971C89BA}|ECom.Domain\\ECom.Domain.csproj|d:\\all .net\\onionarch\\onionarch\\ecom.domain\\irepositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20684FDD-0D68-46C3-A897-46D4971C89BA}|ECom.Domain\\ECom.Domain.csproj|solutionrelative:ecom.domain\\irepositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4C4919A-FF17-4889-A204-0C6379BDD3E2}|ECom.Application\\ECom.Application.csproj|d:\\all .net\\onionarch\\onionarch\\ecom.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4C4919A-FF17-4889-A204-0C6379BDD3E2}|ECom.Application\\ECom.Application.csproj|solutionrelative:ecom.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20684FDD-0D68-46C3-A897-46D4971C89BA}|ECom.Domain\\ECom.Domain.csproj|d:\\all .net\\onionarch\\onionarch\\ecom.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20684FDD-0D68-46C3-A897-46D4971C89BA}|ECom.Domain\\ECom.Domain.csproj|solutionrelative:ecom.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3591375B-DBAF-44DE-B327-FED598570734}|ECom.Infrastructure\\ECom.Infrastructure.csproj|d:\\all .net\\onionarch\\onionarch\\ecom.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3591375B-DBAF-44DE-B327-FED598570734}|ECom.Infrastructure\\ECom.Infrastructure.csproj|solutionrelative:ecom.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99DCBCFA-925A-4765-A4DA-4BC8B21EE6B6}|Presentation\\Presentation.csproj|d:\\all .net\\onionarch\\onionarch\\presentation\\presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{99DCBCFA-925A-4765-A4DA-4BC8B21EE6B6}|Presentation\\Presentation.csproj|solutionrelative:presentation\\presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3591375B-DBAF-44DE-B327-FED598570734}|ECom.Infrastructure\\ECom.Infrastructure.csproj|d:\\all .net\\onionarch\\onionarch\\ecom.infrastructure\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3591375B-DBAF-44DE-B327-FED598570734}|ECom.Infrastructure\\ECom.Infrastructure.csproj|solutionrelative:ecom.infrastructure\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4C4919A-FF17-4889-A204-0C6379BDD3E2}|ECom.Application\\ECom.Application.csproj|d:\\all .net\\onionarch\\onionarch\\ecom.application\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4C4919A-FF17-4889-A204-0C6379BDD3E2}|ECom.Application\\ECom.Application.csproj|solutionrelative:ecom.application\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3591375B-DBAF-44DE-B327-FED598570734}|ECom.Infrastructure\\ECom.Infrastructure.csproj|d:\\all .net\\onionarch\\onionarch\\ecom.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3591375B-DBAF-44DE-B327-FED598570734}|ECom.Infrastructure\\ECom.Infrastructure.csproj|solutionrelative:ecom.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20684FDD-0D68-46C3-A897-46D4971C89BA}|ECom.Domain\\ECom.Domain.csproj|d:\\all .net\\onionarch\\onionarch\\ecom.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20684FDD-0D68-46C3-A897-46D4971C89BA}|ECom.Domain\\ECom.Domain.csproj|solutionrelative:ecom.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20684FDD-0D68-46C3-A897-46D4971C89BA}|ECom.Domain\\ECom.Domain.csproj|d:\\all .net\\onionarch\\onionarch\\ecom.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20684FDD-0D68-46C3-A897-46D4971C89BA}|ECom.Domain\\ECom.Domain.csproj|solutionrelative:ecom.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3591375B-DBAF-44DE-B327-FED598570734}|ECom.Infrastructure\\ECom.Infrastructure.csproj|d:\\all .net\\onionarch\\onionarch\\ecom.infrastructure\\migrations\\20260107131827_initmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3591375B-DBAF-44DE-B327-FED598570734}|ECom.Infrastructure\\ECom.Infrastructure.csproj|solutionrelative:ecom.infrastructure\\migrations\\20260107131827_initmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\All .net\\OnionArch\\OnionArch\\Presentation\\appsettings.json",
+              "RelativeDocumentMoniker": "Presentation\\appsettings.json",
+              "ToolTip": "D:\\All .net\\OnionArch\\OnionArch\\Presentation\\appsettings.json",
+              "RelativeToolTip": "Presentation\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-15T11:40:14.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\All .net\\OnionArch\\OnionArch\\Presentation\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\All .net\\OnionArch\\OnionArch\\Presentation\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAQwHUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T13:52:05.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\All .net\\OnionArch\\OnionArch\\Presentation\\Program.cs",
+              "RelativeDocumentMoniker": "Presentation\\Program.cs",
+              "ToolTip": "D:\\All .net\\OnionArch\\OnionArch\\Presentation\\Program.cs",
+              "RelativeToolTip": "Presentation\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T18:00:09.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Application\\Service\\ProductService.cs",
+              "RelativeDocumentMoniker": "ECom.Application\\Service\\ProductService.cs",
+              "ToolTip": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Application\\Service\\ProductService.cs",
+              "RelativeToolTip": "ECom.Application\\Service\\ProductService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:51:09.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "ECom.Application\\Class1.cs",
+              "ToolTip": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Application\\Class1.cs",
+              "RelativeToolTip": "ECom.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:46:03.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Domain\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "ECom.Domain\\Entities\\Category.cs",
+              "ToolTip": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Domain\\Entities\\Category.cs",
+              "RelativeToolTip": "ECom.Domain\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:49:42.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\All .net\\OnionArch\\OnionArch\\Presentation\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Presentation\\appsettings.Development.json",
+              "ToolTip": "D:\\All .net\\OnionArch\\OnionArch\\Presentation\\appsettings.Development.json",
+              "RelativeToolTip": "Presentation\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-05T19:34:11.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Presentation.http",
+              "DocumentMoniker": "D:\\All .net\\OnionArch\\OnionArch\\Presentation\\Presentation.http",
+              "RelativeDocumentMoniker": "Presentation\\Presentation.http",
+              "ToolTip": "D:\\All .net\\OnionArch\\OnionArch\\Presentation\\Presentation.http",
+              "RelativeToolTip": "Presentation\\Presentation.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-01-07T13:20:15.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "ECom.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ToolTip": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "ECom.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T11:02:53.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductViewModel.cs",
+              "DocumentMoniker": "D:\\All .net\\OnionArch\\OnionArch\\Presentation\\ViewModels\\ProductViewModel.cs",
+              "RelativeDocumentMoniker": "Presentation\\ViewModels\\ProductViewModel.cs",
+              "ToolTip": "D:\\All .net\\OnionArch\\OnionArch\\Presentation\\ViewModels\\ProductViewModel.cs",
+              "RelativeToolTip": "Presentation\\ViewModels\\ProductViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T23:45:50.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Domain\\IRepositories\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "ECom.Domain\\IRepositories\\IGenericRepository.cs",
+              "ToolTip": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Domain\\IRepositories\\IGenericRepository.cs",
+              "RelativeToolTip": "ECom.Domain\\IRepositories\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T23:28:44.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ECom.Infrastructure.csproj",
+              "DocumentMoniker": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Infrastructure\\ECom.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "ECom.Infrastructure\\ECom.Infrastructure.csproj",
+              "ToolTip": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Infrastructure\\ECom.Infrastructure.csproj",
+              "RelativeToolTip": "ECom.Infrastructure\\ECom.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-28T10:48:11.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Domain\\IRepositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "ECom.Domain\\IRepositories\\IProductRepository.cs",
+              "ToolTip": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Domain\\IRepositories\\IProductRepository.cs",
+              "RelativeToolTip": "ECom.Domain\\IRepositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:52:27.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ECom.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ECom.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAYwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:50:48.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Presentation.csproj",
+              "DocumentMoniker": "D:\\All .net\\OnionArch\\OnionArch\\Presentation\\Presentation.csproj",
+              "RelativeDocumentMoniker": "Presentation\\Presentation.csproj",
+              "ToolTip": "D:\\All .net\\OnionArch\\OnionArch\\Presentation\\Presentation.csproj",
+              "RelativeToolTip": "Presentation\\Presentation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-10T23:44:56.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Infrastructure\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "ECom.Infrastructure\\Repositories\\GenericRepository.cs",
+              "ToolTip": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Infrastructure\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "ECom.Infrastructure\\Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T23:28:46.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Application\\Dtos\\ProductDto.cs",
+              "RelativeDocumentMoniker": "ECom.Application\\Dtos\\ProductDto.cs",
+              "ToolTip": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Application\\Dtos\\ProductDto.cs",
+              "RelativeToolTip": "ECom.Application\\Dtos\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T23:44:09.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20260107131827_initMigration.cs",
+              "DocumentMoniker": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Infrastructure\\Migrations\\20260107131827_initMigration.cs",
+              "RelativeDocumentMoniker": "ECom.Infrastructure\\Migrations\\20260107131827_initMigration.cs",
+              "ToolTip": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Infrastructure\\Migrations\\20260107131827_initMigration.cs",
+              "RelativeToolTip": "ECom.Infrastructure\\Migrations\\20260107131827_initMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T13:18:28.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "ECom.Domain\\Entities\\Product.cs",
+              "ToolTip": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "ECom.Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:50:56.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "ECom.Infrastructure\\Class1.cs",
+              "ToolTip": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "ECom.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:48:09.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "ECom.Domain\\Class1.cs",
+              "ToolTip": "D:\\All .net\\OnionArch\\OnionArch\\ECom.Domain\\Class1.cs",
+              "RelativeToolTip": "ECom.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:46:27.768Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

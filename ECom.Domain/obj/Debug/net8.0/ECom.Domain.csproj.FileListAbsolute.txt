@@ -1,0 +1,11 @@
+D:\All .net\OnionArch\OnionArch\ECom.Domain\bin\Debug\net8.0\ECom.Domain.deps.json
+D:\All .net\OnionArch\OnionArch\ECom.Domain\bin\Debug\net8.0\ECom.Domain.dll
+D:\All .net\OnionArch\OnionArch\ECom.Domain\bin\Debug\net8.0\ECom.Domain.pdb
+D:\All .net\OnionArch\OnionArch\ECom.Domain\obj\Debug\net8.0\ECom.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\All .net\OnionArch\OnionArch\ECom.Domain\obj\Debug\net8.0\ECom.Domain.AssemblyInfoInputs.cache
+D:\All .net\OnionArch\OnionArch\ECom.Domain\obj\Debug\net8.0\ECom.Domain.AssemblyInfo.cs
+D:\All .net\OnionArch\OnionArch\ECom.Domain\obj\Debug\net8.0\ECom.Domain.csproj.CoreCompileInputs.cache
+D:\All .net\OnionArch\OnionArch\ECom.Domain\obj\Debug\net8.0\ECom.Domain.dll
+D:\All .net\OnionArch\OnionArch\ECom.Domain\obj\Debug\net8.0\refint\ECom.Domain.dll
+D:\All .net\OnionArch\OnionArch\ECom.Domain\obj\Debug\net8.0\ECom.Domain.pdb
+D:\All .net\OnionArch\OnionArch\ECom.Domain\obj\Debug\net8.0\ref\ECom.Domain.dll

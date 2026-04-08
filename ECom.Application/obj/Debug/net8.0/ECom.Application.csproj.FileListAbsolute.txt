@@ -1,0 +1,15 @@
+D:\All .net\OnionArch\OnionArch\ECom.Application\bin\Debug\net8.0\ECom.Application.deps.json
+D:\All .net\OnionArch\OnionArch\ECom.Application\bin\Debug\net8.0\ECom.Application.dll
+D:\All .net\OnionArch\OnionArch\ECom.Application\bin\Debug\net8.0\ECom.Application.pdb
+D:\All .net\OnionArch\OnionArch\ECom.Application\bin\Debug\net8.0\ECom.Domain.dll
+D:\All .net\OnionArch\OnionArch\ECom.Application\bin\Debug\net8.0\ECom.Domain.pdb
+D:\All .net\OnionArch\OnionArch\ECom.Application\obj\Debug\net8.0\ECom.Application.csproj.AssemblyReference.cache
+D:\All .net\OnionArch\OnionArch\ECom.Application\obj\Debug\net8.0\ECom.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\All .net\OnionArch\OnionArch\ECom.Application\obj\Debug\net8.0\ECom.Application.AssemblyInfoInputs.cache
+D:\All .net\OnionArch\OnionArch\ECom.Application\obj\Debug\net8.0\ECom.Application.AssemblyInfo.cs
+D:\All .net\OnionArch\OnionArch\ECom.Application\obj\Debug\net8.0\ECom.Application.csproj.CoreCompileInputs.cache
+D:\All .net\OnionArch\OnionArch\ECom.Application\obj\Debug\net8.0\ECom.App.88E9B89C.Up2Date
+D:\All .net\OnionArch\OnionArch\ECom.Application\obj\Debug\net8.0\ECom.Application.dll
+D:\All .net\OnionArch\OnionArch\ECom.Application\obj\Debug\net8.0\refint\ECom.Application.dll
+D:\All .net\OnionArch\OnionArch\ECom.Application\obj\Debug\net8.0\ECom.Application.pdb
+D:\All .net\OnionArch\OnionArch\ECom.Application\obj\Debug\net8.0\ref\ECom.Application.dll
